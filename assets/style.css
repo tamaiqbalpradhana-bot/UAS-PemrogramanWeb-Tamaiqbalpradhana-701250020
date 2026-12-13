@@ -1,0 +1,135 @@
+/* =========================
+   1. PENGATURAN DASAR
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+  padding: 30px;
+  color: #1e293b;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1 {
+  color: #183b56;
+}
+
+h2 {
+  color: #183b56;
+}
+
+/* =========================
+   2. CARD / KOTAK KONTEN
+========================= */
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+/* =========================
+   3. FORM INPUT
+========================= */
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 7px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #183b56;
+}
+
+/* =========================
+   4. TOMBOL
+========================= */
+
+button {
+  background: #183b56;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #285779;
+}
+
+/* =========================
+   5. TABEL PENGGAJIAN
+========================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #183b56;
+  color: white;
+}
+
+/* =========================
+   6. NOTIFIKASI
+========================= */
+
+.pesan {
+  background: #e0f2fe;
+  color: #075985;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+/* =========================
+   7. RESPONSIVE
+========================= */
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
