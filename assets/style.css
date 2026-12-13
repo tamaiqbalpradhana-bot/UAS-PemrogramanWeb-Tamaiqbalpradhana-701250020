@@ -133,3 +133,15 @@ th {
     font-size: 24px;
   }
 }
+.btn-hapus {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-hapus:hover {
+  background-color: #b02a37;
+}
