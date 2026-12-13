@@ -16,6 +16,15 @@ $jabatan = $_POST['jabatan'] ?? '';
 $gajiPokok = $_POST['gajiPokok'] ?? '';
 $potongan = $_POST['potongan'] ?? '';
 
+// Validasi agar NIK tidak boleh sama
+foreach ($_SESSION['karyawan'] as $data) {
+    if ($data['nik'] === $nik) {
+        $_SESSION['pesan'] = "NIK sudah terdaftar!";
+        header("Location: index.php");
+        exit;
+    }
+}
+
 // VALIDASI 1: Memeriksa data kosong
 if ($nik === '' || $nama === '' || $jabatan === '') {
     $_SESSION['pesan'] = "Semua data karyawan wajib diisi!";
