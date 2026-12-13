@@ -78,12 +78,9 @@ function rupiah($angka) {
 
     <!-- TABEL RIWAYAT PENGGAJIAN -->
     <div class="card">
-
         <h2>Riwayat Penggajian</h2>
-
         <div class="table-wrapper">
         <table>
-
             <tr>
                 <th>NIK</th>
                 <th>Nama</th>
@@ -92,12 +89,10 @@ function rupiah($angka) {
                 <th>Tunjangan</th>
                 <th>Potongan</th>
                 <th>Gaji Bersih</th>
+                <th>Aksi</th>
             </tr>
-
             <?php if (count($_SESSION['karyawan']) > 0): ?>
-
-                <?php foreach ($_SESSION['karyawan'] as $data): ?>
-
+                <?php foreach ($_SESSION['karyawan'] as $index => $data): ?>
                     <tr>
                         <td><?= htmlspecialchars($data['nik']) ?></td>
                         <td><?= htmlspecialchars($data['nama']) ?></td>
@@ -106,20 +101,25 @@ function rupiah($angka) {
                         <td><?= rupiah($data['tunjangan']) ?></td>
                         <td><?= rupiah($data['potongan']) ?></td>
                         <td><strong><?= rupiah($data['gajiBersih']) ?></strong></td>
+                        <td>
+                            <form action="hapus.php" method="POST"
+                                    onsubmit="return confirm('Yakin ingin menghapus data ini?')">
+
+                                <input type="hidden" name="index"
+                                        value="<?= $index ?>">
+
+                                <button type="submit">Hapus</button>
+                            </form>
+                        </td>
                     </tr>
-
                 <?php endforeach; ?>
-
             <?php else: ?>
-
                 <tr>
-                    <td colspan="7" style="text-align:center">
+                    <td colspan="8" style="text-align:center">
                         Belum ada data penggajian.
                     </td>
                 </tr>
-
             <?php endif; ?>
-
         </table>
         </div>
 
